@@ -4,7 +4,7 @@ Tableau Dashboard: https://public.tableau.com/app/profile/chandana.priya.sriniva
 
 A machine learning project to predict daily unit sales for Corporacion Favorita, Ecuador's largest grocery chain, across 54 stores and 33 product families.
 
-This is based on the Kaggle competition: https://www.kaggle.com/competitions/store-sales-time-series-forecasting
+It is based on the Kaggle competition at https://www.kaggle.com/competitions/store-sales-time-series-forecasting
 
 
 ## Overview
@@ -39,29 +39,29 @@ LightGBM with lag features and holiday encoding achieves a 38% improvement over 
 ## Project Structure
 
     store-sales-forecasting/
-    ├── data/                   Raw CSVs from Kaggle (not committed)
-    ├── src/
-    │   ├── data_loader.py      Merges all Kaggle tables
-    │   ├── features.py         Lag, rolling, holiday, oil features
-    │   ├── train.py            Training pipeline
-    │   └── predict.py          Inference utilities
-    ├── api/
-    │   └── main.py             FastAPI serving endpoint
-    ├── app/
-    │   └── streamlit_app.py    Interactive forecast demo
-    ├── scripts/
-    │   └── prepare_tableau.py  Exports data for Tableau dashboard
-    ├── tests/
-    │   └── test_features.py    Unit tests
-    ├── Dockerfile
-    └── requirements.txt
+        data/                       Raw CSVs from Kaggle (not committed)
+        src/
+            data_loader.py          Merges all the Kaggle tables
+            features.py             Lag, rolling, holiday and oil price features
+            train.py                Training pipeline
+            predict.py              Prediction helpers
+        api/
+            main.py                 FastAPI endpoint that serves forecasts
+        app/
+            streamlit_app.py        Interactive forecast demo
+        scripts/
+            prepare_tableau.py      Exports data for the Tableau dashboard
+        tests/
+            test_features.py        Unit tests
+        Dockerfile
+        requirements.txt
 
 
 ## How to Run
 
 1. Clone the repo and install dependencies
 
-    git clone https://github.com/your-username/store-sales-forecasting.git
+    git clone https://github.com/chandana3105/store-sales-forecasting.git
     cd store-sales-forecasting
     pip install -r requirements.txt
 
